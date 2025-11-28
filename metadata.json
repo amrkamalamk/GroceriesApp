@@ -1,0 +1,5 @@
+{
+  "name": "GroceriesApp",
+  "description": "A smart grocery calculator that tracks items, counts, prices, and weights. Features an AI-powered smart list importer.",
+  "requestFramePermissions": []
+}
